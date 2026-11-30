@@ -41,7 +41,7 @@ TOKEN_DURATION ?= 8h
 AC_DEFAULTS ?= .push-defaults
 
 # OpenShell gateway
-OPENSHELL_VERSION        ?= 0.1.5
+OPENSHELL_VERSION        ?= 0.1.10
 AGENT_SANDBOX_VERSION    ?= v1.0.8
 OPENSHELL_NAMESPACE      ?= openshell
 OPENSHELL_TLS_DIR        ?= auth/openshell
